@@ -1,0 +1,13 @@
+# Normalise line endings so the repository stays identical across Windows,
+# macOS and Linux checkouts.
+* text=auto eol=lf
+
+# The Maven wrapper batch file must keep CRLF to run under cmd.exe.
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Never touch binaries.
+*.png binary
+*.jpg binary
+*.pdf binary
+*.jar binary

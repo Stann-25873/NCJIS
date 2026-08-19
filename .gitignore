@@ -1,0 +1,41 @@
+# --- Java / Maven ---
+target/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# --- IDE ---
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+
+# --- Local overrides ---
+# Real credentials belong in an untracked override, never in the committed
+# application.properties.
+**/application-secret.properties
+.env
+# frontend/.env holds only the default backend origin, no secret, and is the
+# committed default every developer starts from.
+!frontend/.env
+!frontend/.env.example
+
+# --- Node / frontend ---
+node_modules/
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Vite local overrides carry machine-specific ports and stay untracked.
+.env.local
+.env.*.local
